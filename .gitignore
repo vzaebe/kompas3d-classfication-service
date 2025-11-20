@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyCharm
+.idea/
+
+# VSCode
+.vscode/
+
+# Модели и кэш
+models/*.h5
+models/*.pkl
+models/*.npz
+models/features_cache.npz
+
+# Логи
+logs/*.txt
+logs/*.png
+logs/*.pdf
+
+# Статистика
+statistics/*.json
+
+# Конвертированные модели (временные файлы)
+converted_models/*
+!converted_models/.gitkeep
+
+# Датасет (если большой)
+# MCB_B/
+
+# Large mesh files (.obj files that exceed GitHub limits)
+*.obj
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+

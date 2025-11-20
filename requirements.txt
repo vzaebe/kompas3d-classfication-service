@@ -1,0 +1,30 @@
+# Основные библиотеки для машинного обучения
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+tensorflow>=2.13.0
+keras>=2.13.0
+
+# Обработка 3D моделей
+trimesh>=3.23.0
+numpy-stl>=3.0.0
+pywavefront>=1.3.3
+pymeshlab>=2022.2
+
+# Визуализация
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Интерфейс
+streamlit>=1.28.0
+streamlit-option-menu>=0.3.6
+
+# Утилиты
+tqdm>=4.65.0
+Pillow>=10.0.0
+joblib>=1.3.0
+
+# Логирование и статистика
+python-json-logger>=2.0.7
+

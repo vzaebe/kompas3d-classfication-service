@@ -1,0 +1,9 @@
+name: "MCB_B"
+type: "classification"
+format: "mesh"
+train_dir: "./MCB_B/train"
+test_dir: "./MCB_B/test"
+extensions:
+  - ".obj"
+
+

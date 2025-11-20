@@ -1,0 +1,14 @@
+seed: 42
+device: "cpu"
+
+dataset_config: "configs/dataset_mcb_b.yaml"
+model_config: "configs/model_classifier_mlp.yaml"
+trainer_config: "configs/trainer_base.yaml"
+evaluation_config: "configs/evaluation_base.yaml"
+
+paths:
+  data_root: "./MCB_B"
+  artifacts_root: "./models"
+  logs_root: "./logs"
+
+

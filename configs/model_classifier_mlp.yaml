@@ -1,0 +1,9 @@
+type: "mlp_classifier"
+input_dim: 58          # текущий размер признакового вектора из FeatureExtractor
+hidden_dims: [256, 512, 256, 128]
+dropout: 0.3
+num_classes: 0        # будет определено по данным; значение по умолчанию
+framework: "tensorflow"
+checkpoint_path: "./models/neural_network_model.h5"
+
+
